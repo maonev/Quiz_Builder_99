@@ -1,0 +1,60 @@
+{
+  "topic": "How KPR works",
+  "questions": [
+    {
+      "q": "What does KPR stand for in the Indonesian property market?",
+      "options": [
+        "Kredit Pemilikan Rumah",
+        "Kontrak Pembelian Rumah",
+        "Kredit Pembangunan Renovasi",
+        "Keuangan Perumahan Rakyat"
+      ],
+      "answer_index": 0,
+      "explanation": "KPR stands for Kredit Pemilikan Rumah, which translates to Home Ownership Loan in English."
+    },
+    {
+      "q": "Which type of KPR allows individual borrowers to choose from various commercial banks with different interest rates and promotional programs?",
+      "options": [
+        "KPR Subsidi",
+        "KPR Non-Subsidi / Konvensional",
+        "KPR Tapera",
+        "KPR Pekerja Mandiri"
+      ],
+      "answer_index": 1,
+      "explanation": "KPR Non-Subsidi (Conventional) is offered by commercial banks with market-driven interest rates and flexible loan terms, unlike government-subsidized programs."
+    },
+    {
+      "q": "What is the primary purpose of the down payment (DP) paid by the homebuyer when applying for a KPR?",
+      "options": [
+        "To pay the real estate agent's commission directly",
+        "To reduce the principal loan amount and meet regulatory loan-to-value (LTV) limits",
+        "To cover future property maintenance fees for the first year",
+        "To pay the property transfer tax (BPHTB) to the developer"
+      ],
+      "answer_index": 1,
+      "explanation": "The down payment lowers the total amount borrowed from the bank, helping buyers comply with Bank Indonesia's Loan-to-Value (LTV) regulations."
+    },
+    {
+      "q": "During the KPR repayment period, what typically happens to the interest rate after the initial fixed-rate period ends?",
+      "options": [
+        "The interest rate drops to zero percent for the remainder of the loan term",
+        "The interest rate becomes floating, fluctuating based on market conditions and Bank Indonesia rates",
+        "The loan is automatically fully paid off by the bank",
+        "The interest rate remains permanently locked at the initial promotional rate"
+      ],
+      "answer_index": 1,
+      "explanation": "After the initial fixed-rate period expires, KPR loans transition to a floating interest rate that adjusts periodically according to market benchmarks."
+    },
+    {
+      "q": "Which institution typically holds the primary legal certificate (SHM or HGB) of the property while the KPR is still being paid off?",
+      "options": [
+        "The property developer who built the home",
+        "The local land office (BPN)",
+        "The financing bank that approved the KPR",
+        "The Notary / PPAT who processed the sale"
+      ],
+      "answer_index": 2,
+      "explanation": "The bank holds the original property certificate as collateral until the borrower completely pays off the KPR loan."
+    }
+  ]
+}
